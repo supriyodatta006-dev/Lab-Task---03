@@ -1,4 +1,4 @@
-# 💻 HackerRank Lab Tasks — Solutions Repository
+# 💻 HackerRank Lab Tasks - Solutions Repository
 
 This repository contains my solutions to various coding problems from HackerRank that were assigned as lab tasks during my university coursework.
 
